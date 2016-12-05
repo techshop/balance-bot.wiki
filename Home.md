@@ -9,4 +9,4 @@ The following should be bought per student:
 - 1 x [Hobby Gearmotor - 65 RPM (Right Angle, Pair)](https://www.sparkfun.com/products/13258) ($3.95)
 - 1 x [SparkFun Motor Driver - Dual TB6612FNG (1A)](https://www.sparkfun.com/products/9457) ($8.95)
 
-Total cost per student $xxx
+Total cost per student $43.75
